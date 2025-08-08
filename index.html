@@ -1,0 +1,277 @@
+<html>
+<head>
+    <style>
+        @import url("styles.css");	
+        .modal {
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.5); /* Полупрозрачный фон */
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 15% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%; /* Ширина модального окна */
+        }
+    </style>
+    <script type="text/javascript" src="jquery-3.6.1.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('#table_1>tbody>tr>td:even').addClass('just');
+            $('#table_2>tbody>tr>td:even').addClass('just');
+            $('#table_3>tbody>tr>td:even').addClass('just');
+            $('#table_4>tbody>tr>td:even').addClass('just');  
+        });
+    </script>    
+</head>
+
+<body>
+    <header>
+        <table>
+            <tr>
+                <td>
+                    <table class="noBorder">
+                        <tr>
+                            <td class="img">
+                                <img src="/images/head/logo.png" alt="Логотип">
+                            </td>
+                            <td>
+                                Научно-производственное предприятие ЗАО "Аквасинт"
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <table class="noBorder">
+                        <tr>
+                            <td class="img">
+                                <img src="/images/head/tel.png" alt="Телефон">
+                            </td>
+                            <td>
+                                <div>Телефон: +79107747124</div>
+                                <div class="sub">Ежедневно с 8 до 20</div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <a href="https://2gis.ru/vladimir/firm/8304040093949730?m=40.443774%2C56.145399%2F20" class="location-link">
+                        <table class="noBorder">
+                            <tr>
+                                <td class="img">
+                                    <img src="/images/head/loc.png" alt="Локация">
+                                </td>
+                                <td>
+                                    Г. Владимир, ул. Большая Нижегородская, 77
+                                </td>
+                            </tr>
+                        </table>
+                    </a>
+                </td>
+                <td>
+                    <table class="noBorder">
+                        <tr>
+                            <td class="img">
+                                <img src="/images/head/email.png" alt="Email">
+                            </td>
+                            <td>
+                                E-mail: syn6005@yandex.ru
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td><a href="contact.php" class="knopka">Оставить заявку</a></td>
+            </tr>
+        </table>
+    </header>
+
+    <main class="main-page">
+
+        <div class="blue-background">
+            <table class="nonstat1">
+                <tr>
+                    <td style="vertical-align: middle;">
+                        <div class="text2">Аквасинт - компания по созданию сферических наполнителей</div>
+                    </td>
+                    <td class="rounded-img" style="vertical-align: middle;">
+                        <img src="/images/index/1.png" width="60%" alt="Изображение 1">
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <h1 class="new-color">О компании</h1>
+        <h2 class="new-color">Аквасинт:</h2>
+
+        <div class="text" style="margin-left: 20px;">ЗАО Научно-производственное предприятие «Аквасинт» имени академика В.А.Телегина выделилось в 1991г. в 
+            самостоятельное закрытое акционерное общество из состава ВНИИ синтетических смол, г. Владимир. Ведущие 
+            специалисты с 1965г. занимаются исследованиями и решением прикладных задач в области создания полых 
+            сферических наполнителей (микро- и макросфер) и композиционных материалов (сферопластиков) на их основе.
+        </div>
+
+        <div class="text" style="margin-left: 20px;">В январе 2021 года предприятие переименовано в ООО "НПП" "АКВАСИНТ".</div>
+
+        <div class="text" style="margin-bottom: 20px; margin-left: 20px;">Компания является разработчиком рецептур и технологий высокопрочных легковесных композиционных материалов с полым сферическим наполнителем. 
+            В течение многих лет основным заказчиком и потребителем материалов, технологии, оборудования и изделий был военно-промышленный комплекс России. 
+            В настоящее время мы продолжаем активные исследования по совершенствованию рецептур и созданию новых технологий в этом классе материалов в 
+            гражданских целях для народного хозяйства.
+        </div>
+
+        <div style="padding-bottom: 20px;">
+            <table class="nonstat1" style="padding-bottom: 20px;">
+                <tr>
+                    <td style="width: 30%;">
+                        <img src="/images/index/aquaprod.png" width="80%" height="auto" alt="Продукция">
+                    </td>
+                    <td style="width: 70%; vertical-align: top;">
+                        <div class="text">Основными направлениями деятельности компании являются:</div>
+                        <ul style="text-align: left; font-size: 18px; font-family: 'Times New Roman', Times, serif;">
+                            <li style="margin-left: 10px; margin-bottom: 10px;">Разработка рецептур, технологий для получения сферопластиков:</li>
+                            <ul class="sub">
+                                <li style="margin-left: 20px; margin-bottom: 5px;">глубоководного назначения на основе высокопрочных эпоксидных связующих и полых стеклянных микросфер;</li>
+                                <li style="margin-left: 20px;margin-bottom: 10px;">теплоизоляционного и общетехнического назначения на основе полых стеклянных, полимерных микросфер и макросфер.</li>
+                            </ul>
+                            <li style="margin-left: 10px;margin-bottom: 10px;">Разработка технологий для получения композиционных материалов;</li>
+                            <li style="margin-left: 10px;margin-bottom: 10px;">Разработка рецептур и технологий получения и применения на месте потребления эпоксидных компаундов, герметиков и клеев различного назначения и отвердителей для них;</li>
+                        </ul>
+                        <div class="text">Компания располагает собственной исследовательской и производственной базой, комплексом опытного и промышленного оборудования для получения полимерных микро- и макросфер, для производства сферопластиков и любых изделий на их основе, выполняет заказы на крупнотоннажную поставку материалов и изделий.</div>
+                        <div class="text">
+                            <a href="Production.html" class="knopka top-margin">Узнать о продукции</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div style="width: 100%; background-color: rgba(135, 135, 155, 0.155); height: 1050px;">
+            <h1 class="new-color">Фотографии, применение продукции "Аквасинт"</h1>
+            <table class="nonstat1" style="width: 100%; text-align: center; margin: auto; border-spacing: 0;">
+                <tr>
+                    <td style="vertical-align: middle; padding: 10px;">
+                        <div class="image-background">
+                            <a href="/images/index/aqua1.png" target="_blank">
+                                <img src="/images/index/aqua1.png" width="400" height="400" alt="Продукция 1">
+                            </a>
+                            <figcaption>Подводный телеуправляемый комплекс «Аква-ЧС»</figcaption>
+                        </div>
+                    </td>
+                    <td style="vertical-align: middle; padding: 10px;">
+                        <div class="image-background">
+                            <a href="/images/index/metal2.png" target="_blank">
+                                <img src="/images/index/metal2.png" width="400" height="400" alt="Продукция 2">
+                            </a>
+                            <figcaption>Заготовка модели для металлургического производства</figcaption>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="vertical-align: middle; padding: 10px;">
+                        <div class="image-background">
+                            <a href="/images/index/product3.png" target="_blank">
+                                <img src="/images/index/product3.png" width="400" height="400" alt="Продукция 3">
+                            </a>
+                            <figcaption>Образцы продукции</figcaption>
+                        </div>
+                    </td>
+                    <td style="vertical-align: middle; padding: 10px;">
+                        <div class="image-background">
+                            <a href="/images/index/sferopl4.png" target="_blank">
+                                <img src="/images/index/sferopl4.png" width="400" height="400" alt="Продукция 4">
+                            </a>
+                            <figcaption>Производство изделий из сферопластика</figcaption>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div style="width: 100%; background-color: rgba(21, 21, 43, 0.155); height: auto; padding-bottom: 20px;">
+            <h1 class="new-color" style="margin-top: 0%;">Наши заказчики</h1>
+            <h3 class="new-color">Потребители продукции "Аквасинт"</h3>
+
+            <ul>
+                <li>НИИСМ МГТУ имени Н.Э. Баумана, г. Москва.</li>
+                <li>ИТЦ «КБ «Связьморпроект», г. Санкт-Петербург</li>
+                <li><a href="http://www.kai.ru" target="_blank" class="abody">Казанский государственный технический университет им. А.Н. Туполева, г. Казань</a></li>
+                <li><a href="http://www.edboe.ru/" target="_blank" class="abody">ФГУП ОКБ «Океанологической техники», г. Москва</a></li>
+                <li><a href="http://www.febras.ru/~imtp/" target="_blank" class="abody">Институт проблем морских технологий ДВО РАН, г. Владивосток</a></li>
+                <li><a href="http://ktrv.ru/about/structure/409/" target="_blank" class="abody">АО ГНПП «Регион», г. Москва</a></li>
+                <li>«НПО «Винт», г. Москва</li>
+                <li>АО «Красный гидропресс», г. Таганрог</li>
+                <li>АО «Завод им. Г.Н. Петровского», г. Нижний Новгород</li>
+                <li>АО ОНПП «Технология», г. Обнинск</li>
+                <li>ОАО «Кировский завод», г. Киров Калужской обл.</li>
+                <li>ФГУП «ПО «Октябрь», г. Каменск-Уральский</li>
+                <li>ОАО «Мостотрест», г. Москва, Мостоотряды № 114, № 99, № 37. № 10, № 4, № 1 </li>
+                <li>ОАО «Мостоотряд № 19», г. Санкт-Петербург</li>
+                <li><a href="http://www.elems.ru" target="_blank" class="abody">АО  «Уралэлемент», г. Верхний Уфалей</a></li>
+            </ul>
+        </div>
+
+        <div style="width: 100%; height: auto; text-align: center;">
+            <h1 class="new-color" style="margin-top: 0%;">Документы и сертификаты</h1>
+        
+            <div style="padding-bottom: 20px; text-align: center;">
+                <table class="nonstat1" style="padding-bottom: 20px; margin: auto; text-align: center;">
+                    <tr style="text-align: center;">
+                        <figure style="text-align: center;">
+                            <a href="/images/documents/1.png" target="_blank">
+                            <img src="/images/documents/1.png" width="400px" height="600px" style="display: block; margin: auto;" alt="Сертификат 1">
+                        </a>
+                            <figcaption>Сертификат соответствия</figcaption>
+                        </figure>
+                    </tr>
+
+                    <tr>
+                        <td style="text-align: center; padding: 10px; vertical-align: middle;">
+                            <figure style="text-align: center;">
+                                <a href="/images/documents/2.png" target="_blank">
+                                <img class="border-gray" src="/images/documents/2.png" width="400px" height="600px" style="display: block; margin: auto;" alt="Сертификат 2">
+                            </a>
+                                <figcaption>АО "КОНЦЕРН "ЦНИИ "ЭЛЕКТРОПРИБОР", отзыв о продукции - сферопластики ЭДС</figcaption>
+                            </figure>
+                        </td>
+                        <td style="text-align: center; padding: 10px; vertical-align: middle;">
+                            <figure style="text-align: center;">
+                                <a href="/images/documents/3.png" target="_blank">
+                                <img class="border-gray" src="/images/documents/3.png" width="400px" height="600px" style="display: block; margin: auto;" alt="Сертификат 3">
+                            </a>
+                                <figcaption>Институт проблем морских технологий, отзыв о продукции - сферопластики ЭДС</figcaption>
+                            </figure>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: center; padding: 10px; vertical-align: middle;">
+                            <figure style="text-align: center;">
+                                <a href="/images/documents/4.png" target="_blank">
+                                <img class="border-gray" src="/images/documents/4.png" width="400px" height="600px" style="display: block; margin: auto;" alt="Сертификат 4">
+                            </a>
+                                <figcaption>Центральный научно-исследовательский институт - О назначении и эксплуатационных свойствах сферопластиков, ЗАО НПП «Аквасинт»</figcaption>
+                            </figure>
+                        </td>
+                        <td style="text-align: center; padding: 10px; vertical-align: middle;">
+                            <figure style="text-align: center;">
+                                <a href="/images/documents/5.png" target="_blank">
+                                <img class="border-gray" src="/images/documents/5.png" width="400px" height="600px" style="display: block; margin: auto;" alt="Сертификат 5">
+                            </a>
+                                <figcaption>ОПЫТНО КОНСТРУКТОРСКОЕ БЮРО ОКЕАНОЛОГИЧЕСКОЙ ТЕХНИКИ</figcaption>
+                            </figure>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        Copyright - Аквасинт 2024
+    </footer>
+</body>
+</html>

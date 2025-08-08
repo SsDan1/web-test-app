@@ -1,0 +1,341 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+
+	/* Изначальное состояние таблицы */
+	table, td, th {
+		border: 1px solid black;
+		border-collapse: collapse;
+		text-align: center;
+		width: 70%; /* Можно менять в диапозоне от 50 до 100. При маленьких диапазонах может сломаться верхняя часть. Для починки обратиться к классу td.img*/
+		margin: auto;
+	}
+	
+	/* Фиксирование размеров элементов верхней части */
+	td > table {
+		border: 1px solid black;
+		border-collapse: collapse;
+		text-align: center;
+		width: 100%;
+		margin: auto;
+	}
+	
+	/* Закругление углов картинки только для определенного td */
+	td.rounded-img > img {
+    border-radius: 15px; /* Устанавливает закругление углов только для этого изображения */
+	}
+	
+	/*Смещение якоря */
+	a.anchor {
+    display: block;
+    position: relative;
+    top: -100px;
+    visibility: hidden;
+	}
+
+	/* Для красивого изображения текста (не используется) */
+	.text {
+		font-size: 14pt;
+		font-family: "Times New Roman";
+	}
+
+	/* для index */
+	.text2 {
+		font-size: 48pt; 
+    	color: white;
+		font-family: "Times New Roman";
+	}
+	
+	/* Для красивого распределения информации в таблице (используется в jquery)*/
+	.just{
+		text-align: justify;
+	}
+	
+	/* Реализация таблиц, которые несут в себе не только текстовую информацию*/
+	table.nonstat{
+		width: 99%;
+		text-align: justify;
+		margin-left: 20px;
+		table-layout: fixed;
+		border-top-style: hidden;
+		border-bottom-style: hidden;
+		border-left-style: hidden;
+		border-right-style: hidden;
+	}
+	
+	table.nonstat td{
+		border-top-style: hidden;
+		border-bottom-style: hidden;
+		border-left-style: hidden;
+		border-right-style: hidden;
+	}
+
+
+	table.nonstat1 {
+		width: 99%; /* Измените на 100%, чтобы занимала всю ширину */
+		text-align: justify;
+		margin: 0; /* Убираем любые отступы */
+		table-layout: fixed;
+		border-top-style: hidden;
+		border-bottom-style: hidden;
+		border-left-style: hidden;
+		border-right-style: hidden;
+		
+	}
+	
+	table.nonstat1 td{
+		border-top-style: hidden;
+		border-bottom-style: hidden;
+		border-left-style: hidden;
+		border-right-style: hidden;
+	}
+
+	/* синиий фон таблицы index*/
+	.blue-background {
+		background-color: blue;
+		width: 100%; /* Убедитесь, что div занимает 100% ширины родителя */
+		padding: 20px; /* Добавьте подкладку по необходимости */
+		margin: 0; /* Уберите все внешние отступы */
+		box-sizing: border-box; /* Обеспечьте учёт паддинга в ширине */
+	}
+	
+	/* Убедитесь, что таблица внутри div тоже занимает 100% */
+	.blue-background table {
+		width: 100%; /* Устанавливаем ширину таблицы на 100% */
+		margin: 0; /* Убираем отступы */
+		border-spacing: 0; /* Убираем пространство между ячейками */
+	}
+
+
+	/* Разделение страницы на 3 части*/
+	main {
+	margin-top: 140px;
+	margin-bottom: 50px;
+	}
+	
+	header {
+	position: fixed;
+	height: 100px;
+	background-color: #D3D3D3;
+	left: 0;
+	top: 0;
+	width: 100%;
+	z-index: 1;
+	font-size: 24px;
+	}
+	
+	table.nav{
+	table-layout: fixed;
+    width: 100%;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	text-align: center;
+	}
+	
+	footer {
+	background-color: #28445d;
+	color: white;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	height: 30px;
+	text-align: center;
+	}
+	
+
+	.main-page {
+		margin-top: 92px; 
+		margin-bottom: 0px;
+		margin-left: 0%;
+		margin-right: 0%;
+		width: 100%;
+		background-color: #7c72721c;
+		
+		
+	}
+	
+	.togButton {
+		color: red;
+		border-bottom: 1px dashed black;
+		width: 60px;
+		cursor: pointer;
+	}
+	
+	.main-page .blue-background {
+		background-color: rgb(40, 40, 132); /* Установите нужный цвет фона */
+		padding: 20px; /* При необходимости добавьте отступ */
+		margin: 0; 
+		height: 420px;
+		
+	}
+	
+	.main-page .blue-background table {
+		margin: 0; /* Убираем отступы у таблицы внутри div */
+		width: 100%; /* Устанавливаем ширину таблицы на 100%, чтобы занять всё пространство */
+		
+	}
+
+
+
+
+	/* Отдельная настройка верхней части*/
+	header > table{
+		table-layout: fixed;
+		width: 100%;
+		height: 100px;
+		font-size: 20px;
+	}
+	
+	/* удаление границ и увеличение шрифта (для верхней части) */
+	table.noBorder td{
+		border-top-style: hidden;
+		border-bottom-style: hidden;
+		border-left-style: hidden;
+		border-right-style: hidden;
+		font-size: 14pt;
+	}
+	
+	/* Фиксирование размера для картинок верхней части, для освобождение пространства для текста */
+	td.img {
+		width: 15%; /* Менять при поломанной верхней части */
+	}
+
+	/* Загрузка картинки под размеры ячейки */
+	td>img {
+    max-width:100%;
+    height:auto;
+}
+	/* Отступ сверху для таблицы основной части */
+	main>table{
+		margin-top: 20px;
+		margin-bottom: 20px;
+	}
+	
+	/* Отступ для текста */
+	h1, h2, h3, div { 
+	margin-top: 10px;
+	margin-left: 20px;
+	margin-right: 20px;
+	text-align: justify;
+	}
+	
+	/* Отдельный отступ для кнопок */
+	.button{
+		margin-top: 30px;
+		margin-bottom: 40px;
+	}
+
+	/* Настройка менее важной информации в верхней части*/
+	header div.sub
+	{
+		font-size: 14pt;
+		color: gray;
+	}
+	
+	/* Настройка менее важной информации (пока не используется)*/
+	.sub{
+		font-size: 12pt;
+		color: gray;
+	}
+	
+	
+
+	/* Выделение другим цветом заголовков*/
+	h1{
+		color: orange;
+	}
+	
+	.new-color{
+		color: rgb(0, 0, 0);
+	}
+
+	h2{
+		color: brown;
+	}
+	
+	h3{
+		color: blue;
+	}
+	
+	/* Создание кнопки */
+	a.knopka {
+	color: #fff; /* цвет текста */
+	text-decoration: none; /* убирать подчёркивание у ссылок */
+	user-select: none; /* убирать выделение текста */
+	background: #2e4f6b; /* фон кнопки */
+	padding: 1.5em 2em; /* отступ от текста */
+	outline: none; /* убирать контур в Mozilla */
+	border-style: solid;
+	border-width: 3px;
+	border-top-color:#365c7d;
+	border-left-color:#365c7d;
+	border-bottom-color:#264159;
+	border-right-color:#264159;
+	}
+	
+	.top-margin {
+		margin-top: 20px;
+		display: inline-block; /* Чтобы отступ работал корректно */
+	}
+
+	a.knopka:hover { 
+	background: #365c7d; 
+	border-top-color:#3d698f;
+	border-left-color:#3d698f;
+	border-bottom-color:#2e4f6b;
+	border-right-color:#2e4f6b;
+	} /* при наведении курсора мышки */
+
+	a.knopka:active { 
+	background: #1f3447; 
+	border-top-color:#172736;
+	border-left-color:#172736;
+	border-bottom-color:#264159;
+	border-right-color:#264159;
+	} /* при нажатии */
+	
+	/* Изменения в 1-м чтении */
+	/* Стиль для ссылки в header */
+	.location-link {
+		cursor: pointer; /* Меняет курсор на руку */
+		text-decoration: none; /* Убираем подчеркивание текста */
+	}
+
+
+	.image-background {
+		background-color: rgba(154, 171, 245, 0.8); /* Установите нужный цвет заливки */
+		border-radius: 15px; /* Закругляем углы, если нужно */
+		padding: 10px; /* Отступ внутри контейнера, если нужно */
+		position: relative; /* Убедитесь, что будет работать с z-index */
+		display: inline-block; /* Чтобы контент был встроенным элементом */
+	}
+	
+	.abody {
+		color: black; /* Устанавливаем черный цвет для ссылок */
+		text-decoration: none; /* Убираем подчеркивание */
+	}
+	
+	.abody:hover {
+		text-decoration: underline; /* Подчеркивание при наведении */
+	}
+	
+	.main-page div {
+		margin: 0; /* Убираем внешние отступы для всех div внутри main-page */
+		padding: 0; /* Убираем внутренние отступы для всех div внутри main-page */
+	}
+	
+	/* Избегаем применения этих отступов к div с классом image-background */
+	.main-page div.image-background {
+		background-color: rgba(154, 171, 245, 0.8); /* Установите нужный цвет заливки */
+		border-radius: 15px; /* Закругляем углы, если нужно */
+		padding: 10px; /* Отступ внутри контейнера, если нужно */
+		position: relative; /* Убедитесь, что будет работать с z-index */
+		display: inline-block; /* Чтобы контент был встроенным элементом */
+	}
+
+	.border-gray {
+		border: 2px solid gray; /* Устанавливаем серую границу */
+		padding: 5px; /* Добавляем немного отступа внутри границы */
+	}
